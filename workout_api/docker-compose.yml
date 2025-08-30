@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:12.2-alpine
+    container_name: workout_api-db
+    environment:
+      POSTGRES_USER: workout
+      POSTGRES_PASSWORD: workout
+      POSTGRES_DB: workout
+    ports:
+      - "5432:5432"
+
+  api:
+    build: .
+    container_name: workout_api-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload

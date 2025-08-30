@@ -1,0 +1,16 @@
+from datetime import datetime
+
+from sqlalchemy import String, DateTime
+from sqlalchemy.orm import Mapped, relationship
+from sqlalchemy.testing.schema import mapped_column
+
+from workout_api.atleta.models import AtletaModel
+from workout_api.atleta.schemas import Atleta
+from workout_api.contrib.models import BaseModel
+
+
+class CategoriaModel(BaseModel):
+    table_name = "categorias"
+    pk_id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
+    nome: Mapped[str] = mapped_column(String(50), nullable=False)
+    atleta: Mapped[AtletaModel] = relationship(back_populates="categoria")

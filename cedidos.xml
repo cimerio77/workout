@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<dados>
+		
+
+	<cedido id="1">
+		<nome>Assis Fernando da Silva</nome>
+		<matricula>1072098</matricula>
+	</cedido>
+	<cedido id="2">
+		<nome>Amarilio Luiz</nome>
+		<matricula>1513297</matricula>
+	</cedido>
+</dados>

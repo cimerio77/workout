@@ -1,0 +1,3 @@
+<?xml version='1.0' encoding='UTF-8'?>'
+<sb:arquivo xmlns:sb='http://www.tesouro.gov.br/siafi/submissao'>
+<sb:header>
